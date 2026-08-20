@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>赤峰黄金 · 金铜双轮 2026-2030 · 交互式研究版</title>
+<meta name="description" content="赤峰黄金(600988.SH)2026-2030年金铜产量、成本、四情景盈利与估值的交互式深度研究。">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ═══ 封面 · 金条堆叠主题画布 ═══ -->
+<header id="cover">
+  <canvas id="cover-canvas"></canvas>
+  <div class="cover-inner">
+    <p class="cover-kicker">个股深度研究 · 贵金属/铜 · 数据截至 2026-08-20</p>
+    <h1 class="cover-title">赤峰黄金<br><span class="cover-num">金铜双轮</span></h1>
+    <p class="cover-sub">2026-2030：产量跃升、成本平台与四情景盈利估值</p>
+    <p class="cover-lede">2026 年 14.7 吨黄金产销指引只是过渡——SND 斑岩金铜矿(260 吨金当量)、卡农原生矿(2027Q2)与布朗神父项目指向公司自己定调的"2028-2030 产量跃升"。本报告测算：基准情形 2030 年矿产金 23 吨、矿产铜 8.1 万吨；金价 4,500/5,000 美元叠加铜价 9.5/10 万元的四情景下，2030 年归母净利润 106-124 亿元，现价对应 PE 8.4x-7.2x。</p>
+    <div class="cover-chips">
+      <button class="chip" data-goto="#sec-exec">核心结论</button>
+      <button class="chip" data-goto="#sec-production">产量路径</button>
+      <button class="chip" data-goto="#sec-cost">成本曲线</button>
+      <button class="chip" data-goto="#sec-scenario">盈利情景</button>
+      <button class="chip" data-goto="#sec-valuation">估值</button>
+      <button class="chip" data-goto="#sec-verdict">多空裁决</button>
+    </div>
+    <p class="cover-anchor">证据分级：公司披露 &gt; 交叉验证 &gt; 券商转述 &gt; 测算推导[标注] · 本页为研究测算，非投资建议 · 点击图表中的数字可下钻至来源</p>
+    <div class="scroll-hint"><span></span>SCROLL</div>
+  </div>
+</header>
+
+<main style="margin-right:0">
+
+<!-- ═══ §0 核心结论 ═══ -->
+<section id="sec-exec" class="band">
+  <div class="prose">
+    <p class="sec-no">§0 · 核心结论</p>
+    <h2>金是现金牛，铜是第二增长曲线</h2>
+    <p class="dek">2025 年赤峰黄金靠金价 +44% 实现归母净利 +75%；2026 年起，量的逻辑取代价的逻辑——而 2028 年起，铜将贡献四分之一的利润。</p>
+    <p>2025 年公司实现营收 <b>126.39 亿元</b>、归母净利润 <b>30.82 亿元</b>，矿产金产量 14.51 吨、均价 785 元/克<button class="src" data-k="K1">◆K1</button><button class="src" data-k="K2">◆K2</button>。三大事实构成本报告的起点：其一，SND 项目资源量 2026 年 7 月更新至 <b>260 吨金当量</b>(金 172 吨+铜 81 万吨)，较首次公布增长 143%<button class="src" data-k="K6">◆K6</button>；其二，公司 2026 年经营主线明确表述"为 <b>2028-2030 年产量跃升</b>奠定基础"<button class="src" data-k="K4">◆K4</button>；其三，紫金黄金拟入主(持股 25.85%)，带来资金与全球矿山运营协同<button class="src" data-k="K8">◆K8</button>。</p>
+    <p>基准情形下，2030 年公司矿产金销量 <b>23.0 吨</b>(权益 18.7 吨)、矿产铜 <b>8.1 万吨</b>(权益 7.3 万吨)；金价持平 4,500 美元、铜价 9.5 万元/吨的中性情景下，2030 年归母净利润约 <b>105.7 亿元</b>，为 2025 年的 3.4 倍。以下每个数字均可点击下钻至测算依据与来源。</p>
+  </div>
+  <div class="wide xl"><div id="scenario-chart" class="chart-frame"></div></div>
+  <div class="prose">
+    <div class="note-box">
+      <p><b>预期差所在。</b>本模型 2026E 归母 55.3 亿元(金4,500+铜9.5万)，已略高于 iFinD 券商一致预期 50.5 亿元<button class="src" data-k="K9">◆K9</button>——差异主要来自多数券商模型尚未充分计入卡农 2027 年后的铜放量与 SND 的远期弹性。反之，若 SND 预可研(尚未启动)进度不及预期，本模型的 2028 年投产假设即为最大的下修风险。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ §1 产量路径 ═══ -->
+<section id="sec-production" class="band">
+  <div class="prose">
+    <p class="sec-no">§1 · 产量路径</p>
+    <h2>2026 蓄力，2027 起跳，2028-2030 跃升</h2>
+    <p class="dek">每一块金锭 = 1 吨矿产金；每一张铜板 = 0.5 万吨矿产铜。实心为已投产产能，空心虚线为预测/在建。</p>
+    <p>黄金端三引擎：国内矿山(吉隆/五龙/华泰技改 + 锦泰二期 60 万吨/年获批)自 3.8 吨增至 6 吨；塞班现有卡林型金矿约 6 吨稳产，SND 假设 2028 年投产、2030 年爬坡至 2-3 吨/年；瓦萨恢复叠加布朗神父投产，2030 年合计 7 吨。铜端三引擎：塞班电解铜 1.1 万吨(2026 指引)<button class="src" data-k="K4">◆K4</button>、卡农 130 万吨/年设计产能 2027Q2 开采原生矿<button class="src" data-k="K7">◆K7</button>、SND 铜 81 万吨资源 2028 年起接力<button class="src" data-k="K6">◆K6</button>。</p>
+  </div>
+  <div class="wide xl"><div id="gold-units-chart" class="chart-frame"></div></div>
+  <div class="wide xl"><div id="copper-units-chart" class="chart-frame"></div></div>
+  <div class="prose">
+    <h3 class="sub-h">权益产量：归属股东的口径</h3>
+    <p>塞班体系权益 90%，瓦萨实际权益仅 55.8%(赤金香港持金星资源 62% × 金星资源持瓦萨 90%)<button class="src" data-k="K5">◆K5</button>。随着海外增量占比提升，合并口径与权益口径的差距稳定在约 81%——评估成长时应用权益口径。</p>
+    <table class="dt">
+      <thead><tr><th>产量(权益)</th><th>2025A</th><th>2026E</th><th>2027E</th><th>2028E</th><th>2029E</th><th>2030E</th></tr></thead>
+      <tbody>
+        <tr><td>矿产金合并(吨)</td><td class="num">14.5</td><td class="num">14.7</td><td class="num">16.5</td><td class="num">18.5</td><td class="num">20.5</td><td class="num">23.0</td></tr>
+        <tr class="hl"><td>矿产金权益(吨)</td><td class="num">11.7</td><td class="num">11.9</td><td class="num">13.4</td><td class="num">15.1</td><td class="num">16.7</td><td class="num">18.7</td></tr>
+        <tr><td>矿产铜合并(万吨)</td><td class="num">1.00</td><td class="num">1.55</td><td class="num">2.45</td><td class="num">4.50</td><td class="num">6.55</td><td class="num">8.10</td></tr>
+        <tr class="hl"><td>矿产铜权益(万吨)</td><td class="num">0.93</td><td class="num">1.42</td><td class="num">2.23</td><td class="num">4.08</td><td class="num">5.93</td><td class="num">7.32</td></tr>
+      </tbody>
+    </table>
+    <p class="muted" style="margin-top:10px">2025A 为年报实际<button class="src" data-k="K2">◆K2</button>；2026E 黄金采用公司 14.7 吨指引<button class="src" data-k="K4">◆K4</button>；2027 年起为自建模型测算[推导]<button class="src" data-k="K15">◆K15</button>。乐观情形(SND 提速/外延并购)2030 年可达 25 吨以上。</p>
+  </div>
+</section>
+
+<!-- ═══ §2 成本曲线 ═══ -->
+<section id="sec-cost" class="band">
+  <div class="prose">
+    <p class="sec-no">§2 · 成本曲线</p>
+    <h2>金成本进入新平台，铜成本结构性下移</h2>
+    <p class="dek">成对的柱子：售价(实心蓝)对成本(墨线框)——柱顶之间的留白就是单位毛利，它才是利润的真正来源。</p>
+    <p>2025 年矿产金 AISC 372.63 元/克(+32.5%)，加纳可持续发展税 1%→3%、品位下降与雨季叠加，把成本推上不可逆的新平台<button class="src" data-k="K3">◆K3</button>。我们假设基础现金成本每年 +3%，再叠加约 2.2% 随金价浮动的税费：AISC 从 2026E 约 415 元/克(约 1,770 美元/盎司)升至 2030E 约 455 元/克。铜端相反：塞班电解铜受 TC 倒挂拖累接近盈亏平衡<button class="src" data-k="K12">◆K12</button>，而卡农/SND 为自有矿(现金成本约 3.5-4.5 万元/吨)，自有矿占比升至约 80% 带动混合完全成本从 6.5 万降至 4.6 万元/吨。</p>
+  </div>
+  <div class="wide xl"><div id="margin-chart" class="chart-frame"></div></div>
+</section>
+
+<!-- ═══ §3 盈利情景 ═══ -->
+<section id="sec-scenario" class="band">
+  <div class="prose">
+    <p class="sec-no">§3 · 盈利情景</p>
+    <h2>四情景矩阵：金价 × 铜价</h2>
+    <p class="dek">行是金价(4,500 / 5,000 美元)，列是年份，底色深浅即利润体量；每格同时给出归母净利润与现价对应 PE。</p>
+    <p>模型链条：黄金毛利＝销量×(售价−现金成本)，扣固定费用税金约 18-20 亿元，所得税 30%，少数股东占比 12%→14%；再加铜板块归母(老挝税负约 25% + 万象矿业 10% 少数股东)与锌铅钼/稀土约 0.5 亿<button class="src" data-k="K15">◆K15</button>。校准：2026E 与券商一致预期偏差在 ±10% 以内<button class="src" data-k="K9">◆K9</button><button class="src" data-k="K10">◆K10</button>。</p>
+  </div>
+  <div class="wide xl"><div id="np-matrix-chart" class="chart-frame"></div></div>
+  <div class="prose">
+    <div class="note-box">
+      <p><b>弹性读法。</b>金价每 +500 美元，2026 年归母约 +19%、2030 年约 +15%；铜价每 +5,000 元/吨，2030 年归母约 +2.7 亿。2028 年是铜贡献的跳升拐点(卡农原生矿 + SND 投产)，铜板块归母从 5.8 亿翻倍至 13 亿以上，占比从 6% 升至 20%+。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ §4 估值 ═══ -->
+<section id="sec-valuation" class="band">
+  <div class="prose">
+    <p class="sec-no">§4 · 估值</p>
+    <h2>现价隐含的是"产量不增长"的世界</h2>
+    <p class="dek">以 2026-08-20 涨停价 46.99 元、市值 893 亿元计：若产量跃升兑现，2028 年后 PE 降至个位数。</p>
+    <p>当前静态 PE(LYR) 26.3x、PB(MRQ) 5.68x<button class="src" data-k="K9">◆K9</button>。四情景下现价对应 2028E PE 9.7-11.5x、2030E PE 7.2-8.4x。两个折价因素须同时计入：其一，紫金 H 股定增(3.11 亿股、约 94 亿港元)若完成，股本摊薄约 14% 至 22.1 亿股，2026E PE 相应升至 18.8x/15.7x，但账面现金与净资产同步增厚<button class="src" data-k="K8">◆K8</button>；其二，报告日涨停由隔夜金价单日 +4% 驱动，情绪定价处于短期高位<button class="src" data-k="K13">◆K13</button>。</p>
+    <table class="dt">
+      <thead><tr><th>估值(现价46.99元)</th><th>2026E</th><th>2027E</th><th>2028E</th><th>2029E</th><th>2030E</th></tr></thead>
+      <tbody>
+        <tr><td>PE · 金4500/铜9.5万</td><td class="num">16.1x</td><td class="num">14.0x</td><td class="num">11.5x</td><td class="num">9.7x</td><td class="num">8.4x</td></tr>
+        <tr class="hl"><td>PE · 金5000/铜10万</td><td class="num">13.5x</td><td class="num">11.7x</td><td class="num">9.7x</td><td class="num">8.3x</td><td class="num">7.2x</td></tr>
+        <tr><td>PB · 金4500/铜9.5万</td><td class="num">3.4x</td><td class="num">2.9x</td><td class="num">2.4x</td><td class="num">2.1x</td><td class="num">1.8x</td></tr>
+        <tr><td>PB · 金5000/铜10万</td><td class="num">3.3x</td><td class="num">2.7x</td><td class="num">2.3x</td><td class="num">1.9x</td><td class="num">1.6x</td></tr>
+      </tbody>
+    </table>
+    <p class="muted" style="margin-top:10px">PB 假设 2026 年完成定增(+约 87 亿元净资产)、分红率 30%[推导]<button class="src" data-k="K15">◆K15</button>。券商参照：国泰海通目标价 47.88 元(2026 年 18x PE)<button class="src" data-k="K10">◆K10</button>。</p>
+  </div>
+</section>
+
+<!-- ═══ §5 多空裁决 ═══ -->
+<section id="sec-verdict" class="band">
+  <div class="prose">
+    <p class="sec-no">§5 · 多空裁决</p>
+    <h2>天平目前偏向多头，但铰链在 SND</h2>
+    <p class="dek">实心砝码为已落地证据，虚线砝码为尚未兑现的升级触发器；底部红色封条是多空共同的证伪线。</p>
+  </div>
+  <div class="wide xl"><div id="verdict-chart" class="chart-frame"></div></div>
+  <div class="prose">
+    <p>本页结论为分析立场而非交易指令：在金价持平 4,500 美元的保守假设下，2026-2030 归母净利 CAGR 约 14%(中性情景)，当前估值未充分定价远期成长；若 SND 预可研启动且卡农按期达产(两个虚线砝码落盘)，结论强度进一步上调。反之，若 2027 年中前 SND 仍无可研时间表、或瓦萨成本再度失控触及证伪线，则退回"金价单驱动"的保守框架。</p>
+  </div>
+</section>
+
+<!-- ═══ 来源与方法 ═══ -->
+<footer id="sec-sources">
+  <div class="prose">
+    <p class="sec-no">来源与方法</p>
+    <h2>方法、纪律与来源登记</h2>
+    <div class="note-box">
+      <p><b>证据分级。</b>公司披露(年报/公告) &gt; 交叉验证(行情/行业数据) &gt; 券商转述(研报观点) &gt; 测算推导[标注]。2026 年以后的产量、成本、盈利与估值均为自建模型测算，非公司指引；金价/铜价情景为 2026-2030 每年均价持平假设，汇率假设 7.30。</p>
+      <p><b>来源分类(均含日期)。</b><span class="src-cat company">公司披露</span><span class="src-cat industry">行业与官方</span><span class="src-cat broker">券商研究</span><span class="src-cat kimi">研究测算</span></p>
+      <p><b>免责声明。</b>本页面为研究性测算与信息整理，不构成任何投资建议。市场有风险，决策需独立。</p>
+    </div>
+  </div>
+  <div class="wide xl">
+    <div style="margin-top:26px">
+      <p class="chart-title">来源锚点登记 · K1–K15</p>
+      <p class="chart-sub">本报告赖以成立的全部关键数字及其日期化来源 · 点击正文 ◆ 标记可回溯至此</p>
+    </div>
+    <div id="source-list"></div>
+  </div>
+  <div class="prose">
+    <p class="colophon">交互式研究版 · 编制于 2026-08-20 · 数据截至 2026-08-20 · 非投资建议</p>
+  </div>
+</footer>
+
+</main>
+
+<div id="drill-card" hidden></div>
+
+<script src="js/data.js"></script>
+<script src="js/sources-data.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/cover.js"></script>
+<script src="js/chart-scenario.js"></script>
+<script src="js/chart-units.js"></script>
+<script src="js/chart-margin.js"></script>
+<script src="js/chart-matrix.js"></script>
+<script src="js/chart-verdict.js"></script>
+<script src="js/sources.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
